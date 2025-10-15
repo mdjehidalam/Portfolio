@@ -1,0 +1,141 @@
+
+.content {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+   
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    overflow-x: hidden;
+   
+    width: 100%;
+    box-sizing: border-box;
+}
+
+ 
+.inputbox {
+    display: block;
+    margin-bottom: 20px;
+    width: 50vw;
+    color:black;
+}
+
+label {
+    font-size: 20px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+textarea,
+input {
+    width: 50vw;
+    height: 40px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea:focus,
+input:focus {
+    border-color: #4A2CEB;
+    box-shadow: 0 0 10px rgba(74, 44, 235, 0.5);
+    outline: none;
+}
+
+  
+button {
+    background: linear-gradient(135deg, #4A2CEB, #D32FF8);
+    color: #E6EDF5;
+    height: 50px;
+    width: 50vw;
+    border-radius: 20px;
+    font-size: 25px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(211, 47, 248, 0.4);
+}
+
+
+.icon {
+    color: aliceblue;
+    font-size: 30px;
+    height: 100px;
+    width: 50vw;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    a{
+        color:white;
+        
+    }
+    transition-property: all;
+    transition-duration: 1s;
+}
+.icon a:hover {
+    font-size:35px;
+    transform: scale(1.1);
+}
+ 
+.con {
+    margin-top: 100px;
+    font-size:30px;
+}
+
+ 
+@media screen and (max-width: 1000px) {
+    .content {
+        flex-direction: column;
+        margin-left: 10px;
+        font-size: 20px;
+        width: 95vw;
+        overflow: scroll;
+        align-content: center;
+        justify-content: center;
+    }
+    .footer{
+        position: absolute;
+        height: 10vh;
+        margin-bottom: 10px;
+    }
+    textarea,
+    input,
+    button,
+    .icon {
+        width: 90vw;
+    }
+
+    .con {
+        margin-top: 100px;
+    }
+}
+
+#contact{
+    background: linear-gradient(270deg, #4A2CEB, #D32FF8, #FF4081, #4A2CEB);
+    background-size: 600% 600%;
+    transition: all 0.5s ease;
+    animation: gradientBG 3s ease infinite;
+    color: #fff;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}

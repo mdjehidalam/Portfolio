@@ -1,0 +1,81 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    min-height: 80vh;
+    box-sizing: border-box;
+}
+
+.profile {
+    width: 100%;
+    max-width: 350px;
+    background-color: rgba(43, 41, 66, 0.9);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin: 0 auto;
+}
+.c1img{
+    width: 150px;
+    height: 150px;
+    background-image: url('./matrial/ATM.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto 15px auto;
+}
+.c2img {
+    width: 150px;
+    height: 150px;
+    background-image: url('./matrial/number.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto 15px auto;
+}
+.c3img {
+    width: 150px;
+    height: 150px;
+    background-image: url('./matrial/manager.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto 15px auto;
+}
+.c4img {
+    width: 150px;
+    height: 150px;
+    background-image: url('./matrial/netflix.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto 15px auto;
+}
+.card{
+    text-align: justify;
+}
+
+
+#home {
+    background: linear-gradient(270deg, #4A2CEB, #D32FF8, #FF4081, #4A2CEB);
+    background-size: 600% 600%;
+    transition: all 0.5s ease;
+    animation: gradientBG 3s ease infinite;
+    color: #fff;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
